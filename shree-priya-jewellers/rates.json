@@ -1,0 +1,35 @@
+{
+  "currency": "INR",
+  "symbol": "₹",
+  "last_updated": "26 November 2026",
+  "time": "10:00 AM IST",
+  "benchmark": "Madhya Pradesh Bullion Association (Standard Market Rates)",
+  "rates": {
+    "gold_24k": {
+      "name": "24 Karat Pure Gold",
+      "purity": "99.9% Pure",
+      "per_gram": 7850,
+      "per_10g": 78500
+    },
+    "gold_22k": {
+      "name": "22 Karat (916 Hallmark) Gold",
+      "purity": "91.6% Hallmark",
+      "per_gram": 7220,
+      "per_10g": 72200
+    },
+    "gold_18k": {
+      "name": "18 Karat Hallmarked Gold",
+      "purity": "75.0% Hallmark",
+      "per_gram": 5910,
+      "per_10g": 59100
+    },
+    "silver_925": {
+      "name": "92.5 Fine Sterling Silver",
+      "purity": "92.5% Pure",
+      "per_gram": 98,
+      "per_kg": 98000
+    }
+  },
+  "default_making_charges_percent": 12,
+  "gst_percent": 3
+}

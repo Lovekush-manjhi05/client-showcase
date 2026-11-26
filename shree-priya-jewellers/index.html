@@ -1,0 +1,2088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Shree Priya Jewellers · 916 Hallmark Gold &amp; 92.5 Silver · Bijuri, Anuppur</title>
+  <meta name="description" content="Handcrafted 916 hallmarked gold, 92.5 sterling silver, and handmade earrings in Bijuri, Anuppur district. Trusted family jewellers since 1994 on Railway Station Road.">
+  
+  <!-- Canonical & Open Graph -->
+  <link rel="canonical" href="https://lovekush-manjhi05.github.io/client-showcase/shree-priya-jewellers/">
+  <meta property="og:title" content="Shree Priya Jewellers · Bijuri, Anuppur (Estd. 1994)">
+  <meta property="og:description" content="Handcrafted 916 hallmarked gold, 92.5 sterling silver, and handmade bridal jewellery in Bijuri, Madhya Pradesh.">
+  <meta property="og:image" content="assets/images/hero-jewellery.jpg">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+
+  <!-- Fonts: Cormorant Garamond (Editorial Serif) & Plus Jakarta Sans (Clean Humanist Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    /* ==========================================================================
+       DESIGN SYSTEM: WARM IVORY & DEEP ANTIQUE GOLD (ZERO AI FEEL)
+       ========================================================================== */
+    :root {
+      --bg-ivory: #FAF7F2;
+      --bg-ivory-warm: #F4EFEB;
+      --bg-card: #FFFFFF;
+      --text-main: #241E17;
+      --text-body: #4A4237;
+      --text-muted: #786F63;
+      --gold-primary: #947133;
+      --gold-deep: #7A5B24;
+      --gold-light: #C29F5D;
+      --gold-subtle: rgba(148, 113, 51, 0.12);
+      --gold-border: rgba(148, 113, 51, 0.22);
+      --border-subtle: rgba(0, 0, 0, 0.06);
+      --glass-bg: rgba(250, 247, 242, 0.85);
+      --glass-border: rgba(148, 113, 51, 0.18);
+      --shadow-soft: 0 10px 30px -10px rgba(42, 34, 25, 0.07);
+      --shadow-lift: 0 20px 40px -15px rgba(42, 34, 25, 0.12);
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-ivory);
+      color: var(--text-main);
+      font-size: 16px;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-ivory);
+      line-height: 1.65;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    /* Subtle Natural Linen Texture Overlay */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: radial-gradient(rgba(148, 113, 51, 0.04) 1px, transparent 1px);
+      background-size: 24px 24px;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Scroll Progress Indicator */
+    #scrollProgress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 2.5px;
+      background: linear-gradient(90deg, var(--gold-light), var(--gold-primary));
+      width: 0%;
+      z-index: 9999;
+      transition: width 0.1s ease-out;
+    }
+
+    /* Typography */
+    h1, h2, h3, h4, .font-serif {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-weight: 500;
+      color: var(--text-main);
+      line-height: 1.18;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      color: var(--text-body);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s ease;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* ==========================================================================
+       HEADER & NAVIGATION
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      background: var(--glass-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--glass-border);
+      z-index: 1000;
+      transition: all 0.3s ease;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 84px;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .brand-logo-img {
+      height: 52px;
+      width: auto;
+    }
+
+    .nav-links {
+      display: none;
+      align-items: center;
+      gap: 32px;
+      list-style: none;
+    }
+
+    @media (min-width: 992px) {
+      .nav-links {
+        display: flex;
+      }
+    }
+
+    .nav-links a {
+      font-size: 0.9rem;
+      font-weight: 500;
+      color: var(--text-body);
+      letter-spacing: 0.02em;
+      position: relative;
+      padding: 6px 0;
+    }
+
+    .nav-links a:hover {
+      color: var(--gold-primary);
+    }
+
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 0%;
+      height: 1px;
+      background: var(--gold-primary);
+      transition: width 0.25s ease;
+    }
+
+    .nav-links a:hover::after {
+      width: 100%;
+    }
+
+    .header-cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--gold-primary);
+      color: #FFFFFF !important;
+      padding: 10px 22px;
+      border-radius: var(--radius-sm);
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      box-shadow: 0 4px 14px rgba(148, 113, 51, 0.2);
+      transition: background-color 0.25s ease, transform 0.2s ease;
+    }
+
+    .header-cta-btn:hover {
+      background: var(--gold-deep);
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       HERO: EDITORIAL ASYMMETRIC PHOTOGRAPHY & BIJURI BACKDROP
+       ========================================================================== */
+    .hero-section {
+      padding: 60px 0 90px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-backdrop-layer {
+      position: absolute;
+      top: -10%;
+      right: -5%;
+      width: 55%;
+      height: 110%;
+      background-image: url('assets/images/bijuri-river-landscape.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.12;
+      filter: saturate(0.6) blur(1px);
+      mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 75%);
+      -webkit-mask-image: radial-gradient(circle at 50% 50%, black 30%, transparent 75%);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    @media (min-width: 992px) {
+      .hero-grid {
+        grid-template-columns: 1.1fr 1fr;
+        gap: 70px;
+        min-height: 580px;
+      }
+    }
+
+    .hero-content {
+      padding-right: 0;
+    }
+
+    @media (min-width: 992px) {
+      .hero-content {
+        padding-right: 20px;
+      }
+    }
+
+    .hero-tagline {
+      display: inline-block;
+      font-size: 0.82rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 18px;
+    }
+
+    .hero-title {
+      font-size: clamp(2.4rem, 4.8vw, 4.4rem);
+      font-weight: 400;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      color: var(--text-main);
+    }
+
+    .hero-title em {
+      font-style: italic;
+      color: var(--gold-primary);
+      font-weight: 500;
+    }
+
+    .hero-description {
+      font-size: 1.1rem;
+      color: var(--text-body);
+      line-height: 1.7;
+      margin-bottom: 34px;
+      max-width: 540px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .btn-secondary-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--gold-primary);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--gold-light);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary-link:hover {
+      color: var(--gold-deep);
+      border-bottom-color: var(--gold-deep);
+      padding-left: 4px;
+    }
+
+    /* Hero Photo Presentation: Hand-framed, Asymmetric */
+    .hero-visual-frame {
+      position: relative;
+    }
+
+    .hero-photo-wrapper {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lift);
+      border: 1px solid var(--gold-border);
+      background: #FFFFFF;
+    }
+
+    .hero-photo-wrapper img {
+      width: 100%;
+      height: 520px;
+      object-fit: cover;
+      object-position: center 25%;
+      transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .hero-photo-wrapper:hover img {
+      transform: scale(1.025);
+    }
+
+    .hero-floating-caption {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(148, 113, 51, 0.2);
+      border-radius: var(--radius-sm);
+      padding: 14px 18px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .caption-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .caption-sub {
+      font-size: 0.75rem;
+      color: var(--gold-primary);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 600;
+    }
+
+    /* ==========================================================================
+       COLLECTIONS: ASYMMETRIC EDITORIAL PANELS (NOT EQUAL CARDS)
+       ========================================================================== */
+    .collections-section {
+      padding: 100px 0;
+      background: var(--bg-ivory-warm);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .section-intro-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 60px;
+    }
+
+    @media (min-width: 768px) {
+      .section-intro-row {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+    }
+
+    .section-eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-heading {
+      font-size: clamp(2rem, 3.5vw, 3rem);
+      font-weight: 400;
+      line-height: 1.15;
+    }
+
+    .section-subtext {
+      max-width: 480px;
+      font-size: 1rem;
+      color: var(--text-muted);
+    }
+
+    /* Editorial Mosaic Grid */
+    .editorial-mosaic {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+    }
+
+    @media (min-width: 768px) {
+      .editorial-mosaic {
+        grid-template-columns: repeat(12, 1fr);
+      }
+    }
+
+    .mosaic-panel {
+      position: relative;
+      background: #FFFFFF;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid var(--gold-border);
+      cursor: pointer;
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s ease;
+    }
+
+    .mosaic-panel:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lift);
+    }
+
+    /* Panel Sizing & Asymmetry */
+    .panel-col-7 {
+      grid-column: span 12;
+    }
+    .panel-col-5 {
+      grid-column: span 12;
+    }
+    .panel-col-4 {
+      grid-column: span 12;
+    }
+    .panel-col-8 {
+      grid-column: span 12;
+    }
+    .panel-col-6 {
+      grid-column: span 12;
+    }
+    .panel-col-12 {
+      grid-column: span 12;
+    }
+
+    @media (min-width: 768px) {
+      .panel-col-7 { grid-column: span 7; }
+      .panel-col-5 { grid-column: span 5; }
+      .panel-col-4 { grid-column: span 4; }
+      .panel-col-8 { grid-column: span 8; }
+      .panel-col-6 { grid-column: span 6; }
+      .panel-col-12 { grid-column: span 12; }
+    }
+
+    .panel-image-wrap {
+      position: relative;
+      overflow: hidden;
+      background: var(--bg-ivory);
+    }
+
+    .panel-h-tall { height: 440px; }
+    .panel-h-medium { height: 360px; }
+    .panel-h-banner { height: 380px; }
+
+    .panel-image-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .mosaic-panel:hover .panel-image-wrap img {
+      transform: scale(1.04);
+    }
+
+    .panel-details {
+      padding: 24px 26px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FFFFFF;
+      border-top: 1px solid rgba(148, 113, 51, 0.1);
+    }
+
+    .panel-cat-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 2px;
+    }
+
+    .panel-cat-desc {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+
+    .panel-tap-link {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gold-primary);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      white-space: nowrap;
+    }
+
+    /* ==========================================================================
+       "FROM BIJURI" HERITAGE STORY
+       ========================================================================== */
+    .story-section {
+      padding: 120px 0;
+      position: relative;
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    @media (min-width: 992px) {
+      .story-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 80px;
+      }
+    }
+
+    .story-visuals {
+      position: relative;
+    }
+
+    .story-main-img {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--gold-border);
+      box-shadow: var(--shadow-lift);
+      height: 480px;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .story-floating-card {
+      position: absolute;
+      bottom: -25px;
+      right: 20px;
+      background: var(--bg-ivory);
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-md);
+      padding: 22px 26px;
+      box-shadow: var(--shadow-lift);
+      max-width: 290px;
+    }
+
+    .story-floating-card h4 {
+      font-size: 1.3rem;
+      color: var(--gold-deep);
+      margin-bottom: 6px;
+    }
+
+    .story-floating-card p {
+      font-size: 0.84rem;
+      color: var(--text-body);
+      line-height: 1.5;
+    }
+
+    .story-text-col {
+      padding-left: 0;
+    }
+
+    @media (min-width: 992px) {
+      .story-text-col {
+        padding-left: 20px;
+      }
+    }
+
+    .story-heading {
+      font-size: clamp(2.2rem, 3.8vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.2;
+      margin-bottom: 26px;
+    }
+
+    .story-lead-p {
+      font-size: 1.15rem;
+      color: var(--text-main);
+      font-style: italic;
+      line-height: 1.7;
+      margin-bottom: 20px;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .story-body-p {
+      font-size: 0.98rem;
+      color: var(--text-body);
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    /* ==========================================================================
+       DAILY GOLD & SILVER RATES (READ FROM rates.json)
+       ========================================================================== */
+    .rates-section {
+      padding: 90px 0;
+      background: var(--bg-ivory-warm);
+      border-top: 1px solid var(--border-subtle);
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .rates-card-container {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 36px 28px;
+      box-shadow: var(--shadow-soft);
+      max-width: 1040px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .rates-card-container {
+        padding: 48px 50px;
+      }
+    }
+
+    .rates-header {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 36px;
+      border-bottom: 1px solid rgba(148, 113, 51, 0.15);
+      padding-bottom: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .rates-header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-end;
+      }
+    }
+
+    .rates-title {
+      font-size: 2.2rem;
+      color: var(--text-main);
+    }
+
+    .rates-meta {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    .rates-meta strong {
+      color: var(--gold-primary);
+    }
+
+    .rates-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+
+    @media (min-width: 640px) {
+      .rates-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .rates-grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+    }
+
+    .rate-box {
+      background: var(--bg-ivory);
+      border: 1px solid rgba(148, 113, 51, 0.2);
+      border-radius: var(--radius-md);
+      padding: 24px 20px;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .rate-box:hover {
+      border-color: var(--gold-primary);
+      transform: translateY(-2px);
+    }
+
+    .rate-purity {
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 6px;
+    }
+
+    .rate-metal-name {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 14px;
+      line-height: 1.15;
+    }
+
+    .rate-price-row {
+      margin-top: auto;
+    }
+
+    .rate-price {
+      font-size: 1.95rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      line-height: 1;
+      margin-bottom: 4px;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .rate-unit {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+
+    .rates-disclaimer {
+      margin-top: 28px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      text-align: center;
+      line-height: 1.5;
+    }
+
+    /* ==========================================================================
+       COST ESTIMATE CALCULATOR (TRANSPARENT 916 & 92.5 FORMULA)
+       ========================================================================== */
+    .calc-section {
+      padding: 100px 0;
+    }
+
+    .calc-box {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      padding: 36px 24px;
+      box-shadow: var(--shadow-lift);
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    @media (min-width: 768px) {
+      .calc-box {
+        padding: 50px 48px;
+      }
+    }
+
+    .calc-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 36px;
+      margin-top: 36px;
+    }
+
+    @media (min-width: 992px) {
+      .calc-grid {
+        grid-template-columns: 1.2fr 1fr;
+        gap: 50px;
+        align-items: stretch;
+      }
+    }
+
+    .calc-form {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .form-field label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-main);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .form-field select,
+    .form-field input[type="number"] {
+      width: 100%;
+      height: 48px;
+      padding: 0 16px;
+      background: var(--bg-ivory);
+      border: 1px solid rgba(148, 113, 51, 0.25);
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      color: var(--text-main);
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .form-field select:focus,
+    .form-field input[type="number"]:focus {
+      border-color: var(--gold-primary);
+    }
+
+    .slider-range-box {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .slider-range-box input[type="range"] {
+      flex-grow: 1;
+      accent-color: var(--gold-primary);
+      cursor: pointer;
+    }
+
+    .slider-val-badge {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gold-deep);
+      background: var(--gold-subtle);
+      padding: 4px 10px;
+      border-radius: 6px;
+      min-width: 48px;
+      text-align: center;
+    }
+
+    /* Calculator Result Receipt Card */
+    .calc-receipt {
+      background: var(--bg-ivory-warm);
+      border: 1px dashed var(--gold-primary);
+      border-radius: var(--radius-md);
+      padding: 30px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .receipt-header {
+      border-bottom: 1px solid rgba(148, 113, 51, 0.2);
+      padding-bottom: 14px;
+      margin-bottom: 18px;
+    }
+
+    .receipt-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.45rem;
+      font-weight: 600;
+      color: var(--text-main);
+    }
+
+    .receipt-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 0.9rem;
+    }
+
+    .receipt-row {
+      display: flex;
+      justify-content: space-between;
+      color: var(--text-body);
+    }
+
+    .receipt-row.total-row {
+      border-top: 1.5px solid var(--gold-primary);
+      padding-top: 14px;
+      margin-top: 6px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .receipt-total-val {
+      font-size: 1.8rem;
+      color: var(--gold-deep);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    .receipt-note {
+      font-size: 0.76rem;
+      color: var(--text-muted);
+      line-height: 1.45;
+      margin: 18px 0 20px 0;
+    }
+
+    .btn-send-calc-wa {
+      background: #25D366;
+      color: #FFFFFF;
+      padding: 13px 20px;
+      border-radius: var(--radius-sm);
+      font-size: 0.9rem;
+      font-weight: 700;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 4px 14px rgba(37, 211, 102, 0.25);
+      transition: background 0.2s ease, transform 0.15s ease;
+    }
+
+    .btn-send-calc-wa:hover {
+      background: #20ba59;
+      transform: translateY(-1px);
+    }
+
+    /* ==========================================================================
+       CONTACT & SHOWROOM VISIT
+       ========================================================================== */
+    .contact-section {
+      padding: 100px 0 120px;
+      background: var(--bg-ivory-warm);
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .contact-card {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lift);
+      display: grid;
+      grid-template-columns: 1fr;
+    }
+
+    @media (min-width: 992px) {
+      .contact-card {
+        grid-template-columns: 1.1fr 1fr;
+      }
+    }
+
+    .contact-info-panel {
+      padding: 44px 32px;
+    }
+
+    @media (min-width: 768px) {
+      .contact-info-panel {
+        padding: 56px 48px;
+      }
+    }
+
+    .contact-showroom-name {
+      font-size: 2.4rem;
+      color: var(--text-main);
+      margin-bottom: 8px;
+    }
+
+    .contact-tagline-sub {
+      font-size: 0.88rem;
+      color: var(--gold-primary);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.12em;
+      margin-bottom: 30px;
+    }
+
+    .contact-detail-items {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-bottom: 36px;
+    }
+
+    .detail-item-box {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .detail-icon-circle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--gold-subtle);
+      border: 1px solid var(--gold-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--gold-deep);
+      flex-shrink: 0;
+    }
+
+    .detail-label {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+
+    .detail-text {
+      font-size: 0.95rem;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    .contact-action-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn-directions {
+      background: var(--text-main);
+      color: #FFFFFF;
+      padding: 12px 24px;
+      border-radius: var(--radius-sm);
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s ease;
+    }
+
+    .btn-directions:hover {
+      background: var(--gold-deep);
+    }
+
+    .contact-visual-panel {
+      position: relative;
+      background: var(--bg-ivory);
+      min-height: 380px;
+    }
+
+    .contact-visual-panel img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .map-badge-overlay {
+      position: absolute;
+      bottom: 24px;
+      left: 24px;
+      right: 24px;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(10px);
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--gold-border);
+      font-size: 0.85rem;
+      color: var(--text-main);
+    }
+
+    /* ==========================================================================
+       MODAL: GLASS POP-UP FOR CATEGORY ENQUIRIES
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(28, 25, 23, 0.65);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      z-index: 2000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    .modal-backdrop.active {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .modal-box {
+      background: #FFFFFF;
+      border: 1px solid var(--gold-border);
+      border-radius: var(--radius-lg);
+      max-width: 520px;
+      width: 100%;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.2);
+      transform: scale(0.94) translateY(20px);
+      transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .modal-backdrop.active .modal-box {
+      transform: scale(1) translateY(0);
+    }
+
+    .modal-photo-wrap {
+      height: 250px;
+      position: relative;
+    }
+
+    .modal-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .modal-close-btn {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.9);
+      border: 1px solid var(--gold-border);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      color: var(--text-main);
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .modal-close-btn:hover {
+      background: #FFFFFF;
+    }
+
+    .modal-body {
+      padding: 28px 26px;
+    }
+
+    .modal-tag {
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold-primary);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    .modal-title {
+      font-size: 1.75rem;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .modal-desc {
+      font-size: 0.92rem;
+      color: var(--text-body);
+      line-height: 1.6;
+      margin-bottom: 22px;
+    }
+
+    .modal-wa-btn {
+      width: 100%;
+      background: #25D366;
+      color: #FFFFFF;
+      padding: 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-weight: 700;
+      text-align: center;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    /* ==========================================================================
+       MOBILE GLASS BOTTOM DOCK (MOBILE-FIRST, THUMB-FRIENDLY)
+       ========================================================================== */
+    .mobile-glass-dock {
+      position: fixed;
+      bottom: 16px;
+      left: 16px;
+      right: 16px;
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1px solid var(--gold-border);
+      border-radius: 40px;
+      height: 64px;
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      padding: 0 12px;
+      z-index: 1000;
+      box-shadow: 0 10px 30px rgba(42, 34, 25, 0.15);
+    }
+
+    @media (min-width: 992px) {
+      .mobile-glass-dock {
+        display: none;
+      }
+    }
+
+    .dock-btn {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      color: var(--text-body);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      transition: color 0.2s ease;
+    }
+
+    .dock-btn svg {
+      width: 20px;
+      height: 20px;
+      stroke: currentColor;
+      fill: none;
+      stroke-width: 2;
+    }
+
+    .dock-btn.active,
+    .dock-btn:hover {
+      color: var(--gold-primary);
+    }
+
+    .dock-wa-btn {
+      color: #25D366 !important;
+    }
+
+    /* ==========================================================================
+       FOOTER
+       ========================================================================== */
+    .site-footer {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border-subtle);
+      padding: 60px 0 100px;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (min-width: 992px) {
+      .site-footer {
+        padding-bottom: 50px;
+      }
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+
+    @media (min-width: 768px) {
+      .footer-grid {
+        grid-template-columns: 1.5fr 1fr 1fr;
+      }
+    }
+
+    .footer-brand-p {
+      margin-top: 14px;
+      font-size: 0.92rem;
+      line-height: 1.6;
+      max-width: 400px;
+    }
+
+    .footer-col h4 {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.35rem;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .footer-links {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .footer-links a:hover {
+      color: var(--gold-primary);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid var(--border-subtle);
+      padding-top: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 0.8rem;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .footer-bottom {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+      }
+    }
+
+    /* Respect Prefers-Reduced-Motion */
+    @media (prefers-reduced-motion: reduce) {
+      * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scrollProgress"></div>
+
+  <!-- SITE HEADER -->
+  <header class="site-header">
+    <div class="container">
+      <div class="header-inner">
+        
+        <!-- Brand Logo Lockup -->
+        <a href="#home" class="brand-link" aria-label="Shree Priya Jewellers Home">
+          <img src="assets/logo/logo-lockup.svg" alt="Shree Priya Jewellers Bijuri Estd. 1994" class="brand-logo-img">
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav>
+          <ul class="nav-links">
+            <li><a href="#collections">Handcrafted Collections</a></li>
+            <li><a href="#rates">Daily Gold Rate</a></li>
+            <li><a href="#calculator">Price Estimator</a></li>
+            <li><a href="#story">From Bijuri</a></li>
+            <li><a href="#contact">Showroom</a></li>
+          </ul>
+        </nav>
+
+        <!-- Direct WhatsApp Action Button -->
+        <div>
+          <a href="https://wa.me/919826460145?text=Namaste%20Shree%20Priya%20Jewellers,%20I%20am%20inquiring%20about%20your%20jewellery%20collection." 
+             target="_blank" rel="noopener" class="header-cta-btn">
+            <span>Enquire on WhatsApp</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION: EDITORIAL ASYMMETRIC DESIGN -->
+  <section class="hero-section" id="home">
+    <!-- Subtle Kewai River / Maikal Hills Silhouette Backdrop -->
+    <div class="hero-backdrop-layer"></div>
+
+    <div class="container">
+      <div class="hero-grid">
+        
+        <!-- Left Editorial Copy -->
+        <div class="hero-content">
+          <span class="hero-tagline">Bijuri · Estd. 1994 · 916 Hallmark</span>
+          
+          <h1 class="hero-title">
+            Pure gold, <em>shaped by hand</em> in Bijuri since 1994.
+          </h1>
+
+          <p class="hero-description">
+            For three decades, families across Anuppur district have visited our showroom on Railway Station Road for authentic 916 hallmarked gold, heirloom bridal necklaces, and pure 92.5 sterling silver.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#rates" class="header-cta-btn">
+              <span>View Today's Gold Rate</span>
+            </a>
+            <a href="#collections" class="btn-secondary-link">
+              <span>Explore Handcrafted Collections →</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Visual Showcase: Real 22K Bridal Gold Piece -->
+        <div class="hero-visual-frame">
+          <div class="hero-photo-wrapper">
+            <img src="assets/images/hero-jewellery.jpg" alt="22K 916 Hallmarked Pure Gold Bridal Necklace Shree Priya Jewellers" loading="eager">
+            <div class="hero-floating-caption">
+              <div>
+                <div class="caption-title">22K Regal Floral Choker</div>
+                <div class="caption-sub">916 Hallmark Certified</div>
+              </div>
+              <a href="#calculator" style="font-size:0.85rem; font-weight:700; color:var(--gold-deep);">
+                Calculate Price →
+              </a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- COLLECTIONS: EDITORIAL ASYMMETRIC PANELS -->
+  <section class="collections-section" id="collections">
+    <div class="container">
+      
+      <div class="section-intro-row">
+        <div>
+          <span class="section-eyebrow">Handcrafted in Precious Metals</span>
+          <h2 class="section-heading">Curated Showroom Collections</h2>
+        </div>
+        <p class="section-subtext">
+          Every ornament in our showroom carries certified hallmarked purity, crafted with patience by traditional karigars for your life's most cherished occasions.
+        </p>
+      </div>
+
+      <!-- Asymmetric Editorial Mosaic -->
+      <div class="editorial-mosaic">
+        
+        <!-- Panel 1: Bridal Necklaces (Col 7 - Large Feature) -->
+        <div class="mosaic-panel panel-col-7" onclick="openModal('necklaces')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-tall">
+            <img src="assets/images/cat-necklace.jpg" alt="Handcrafted 916 Gold Bridal Necklaces Bijuri" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">Bridal Necklaces &amp; Chokers</h3>
+              <p class="panel-cat-desc">22K 916 Hallmarked Temple &amp; Antique Wedding Pieces</p>
+            </div>
+            <span class="panel-tap-link">Enquire ↗</span>
+          </div>
+        </div>
+
+        <!-- Panel 2: Handmade Earrings (Col 5 - Facebook Highlight) -->
+        <div class="mosaic-panel panel-col-5" onclick="openModal('earrings')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-tall">
+            <img src="assets/images/cat-earrings.jpg" alt="Traditional Handmade Gold Jhumkas Shree Priya Jewellers" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">Handmade Jhumkas &amp; Drops</h3>
+              <p class="panel-cat-desc">Detailed Filigree &amp; Lightweight Daily Gold Wear</p>
+            </div>
+            <span class="panel-tap-link">Enquire ↗</span>
+          </div>
+        </div>
+
+        <!-- Panel 3: Gold Bangles & Kadas (Col 4) -->
+        <div class="mosaic-panel panel-col-4" onclick="openModal('bangles')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-medium">
+            <img src="assets/images/cat-bangles.jpg" alt="Traditional 916 Gold Bangles and Kadas" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">Traditional Kadas</h3>
+              <p class="panel-cat-desc">Solid 916 Hallmark Pairs</p>
+            </div>
+            <span class="panel-tap-link">Enquire ↗</span>
+          </div>
+        </div>
+
+        <!-- Panel 4: Rings & Solitaires (Col 4) -->
+        <div class="mosaic-panel panel-col-4" onclick="openModal('rings')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-medium">
+            <img src="assets/images/cat-rings.jpg" alt="Gold and Solitaire Rings Bijuri Showroom" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">Rings &amp; Solitaires</h3>
+              <p class="panel-cat-desc">His &amp; Her Engagement Bands</p>
+            </div>
+            <span class="panel-tap-link">Enquire ↗</span>
+          </div>
+        </div>
+
+        <!-- Panel 5: Sacred Pendants (Col 4) -->
+        <div class="mosaic-panel panel-col-4" onclick="openModal('pendants')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-medium">
+            <img src="assets/images/cat-pendants.jpg" alt="Sacred Bal Gopal & Floral Pendants" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">Sacred Pendants</h3>
+              <p class="panel-cat-desc">Devotional &amp; Everyday Motifs</p>
+            </div>
+            <span class="panel-tap-link">Enquire ↗</span>
+          </div>
+        </div>
+
+        <!-- Panel 6: 92.5 Sterling Silver (Col 12 - Instagram Feature Banner) -->
+        <div class="mosaic-panel panel-col-12" onclick="openModal('silver')" role="button" tabindex="0">
+          <div class="panel-image-wrap panel-h-banner">
+            <img src="assets/images/cat-silver.jpg" alt="92.5 Fine Sterling Silver Jewellery and Ornaments" loading="lazy">
+          </div>
+          <div class="panel-details">
+            <div>
+              <h3 class="panel-cat-title">92.5 Fine Sterling Silver Collection</h3>
+              <p class="panel-cat-desc">Hallmarked silver anklets (payal), pooja utensils, bridal thalis, and contemporary silver jewellery.</p>
+            </div>
+            <span class="panel-tap-link">Enquire on WhatsApp ↗</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- "FROM BIJURI" HERITAGE STORY SECTION -->
+  <section class="story-section" id="story">
+    <div class="container">
+      <div class="story-grid">
+        
+        <!-- Story Visual -->
+        <div class="story-visuals">
+          <img src="assets/images/craft-detail.jpg" alt="Goldsmith Craftsmanship Shree Priya Jewellers" class="story-main-img" loading="lazy">
+          <div class="story-floating-card">
+            <h4>Railway Station Road</h4>
+            <p>Behind Samudayik Bhawan, Bijuri. Proudly rooted in Anuppur district, MP 484440.</p>
+          </div>
+        </div>
+
+        <!-- Story Narrative -->
+        <div class="story-text-col">
+          <span class="section-eyebrow">From Bijuri with Honesty</span>
+          <h2 class="story-heading">A family jeweller built on pure trust since 1994.</h2>
+          
+          <p class="story-lead-p">
+            "In our town near the serene Kewai River and the sacred hills of Anuppur, gold is not simply an ornament. It is an investment of honest hard work, celebrated across generations."
+          </p>
+
+          <p class="story-body-p">
+            When Shree Priya Jewellers opened its doors in 1994, our promise was straightforward: transparent purity, authentic 916 hallmarked jewellery, and honest pricing. Over the past thirty years, generations of families from Bijuri, Kotma, and nearby towns have walked through our doors for wedding shopping, baby namkaran silver, and festive celebrations.
+          </p>
+
+          <p class="story-body-p">
+            We weigh every piece in front of you on government-certified digital scales, explain the making charges clearly, and ensure you leave with complete peace of mind.
+          </p>
+
+          <div style="margin-top: 30px;">
+            <a href="#contact" class="btn-secondary-link">Visit Our Bijuri Showroom →</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY GOLD & SILVER RATES (READ LIVE FROM rates.json) -->
+  <section class="rates-section" id="rates">
+    <div class="container">
+      <div class="rates-card-container">
+        
+        <div class="rates-header">
+          <div>
+            <span class="section-eyebrow">Madhya Pradesh Bullion Benchmark</span>
+            <h2 class="rates-title">Daily Bullion Benchmark Rates</h2>
+          </div>
+          <div class="rates-meta">
+            Last Updated: <strong id="ratesLastUpdated">26 November 2026 · 10:00 AM</strong>
+          </div>
+        </div>
+
+        <div class="rates-grid">
+          
+          <!-- 24K Gold -->
+          <div class="rate-box">
+            <span class="rate-purity">99.9% Pure</span>
+            <h3 class="rate-metal-name">24 Karat Gold</h3>
+            <div class="rate-price-row">
+              <div class="rate-price" id="rate24k">₹7,850</div>
+              <div class="rate-unit">per gram (₹78,500 / 10g)</div>
+            </div>
+          </div>
+
+          <!-- 22K Gold (916 Hallmark) -->
+          <div class="rate-box" style="border-color:var(--gold-primary); background:rgba(148, 113, 51, 0.05);">
+            <span class="rate-purity">91.6% Hallmark</span>
+            <h3 class="rate-metal-name">22 Karat (916)</h3>
+            <div class="rate-price-row">
+              <div class="rate-price" id="rate22k" style="color:var(--gold-deep);">₹7,220</div>
+              <div class="rate-unit">per gram (₹72,200 / 10g)</div>
+            </div>
+          </div>
+
+          <!-- 18K Gold -->
+          <div class="rate-box">
+            <span class="rate-purity">75.0% Hallmark</span>
+            <h3 class="rate-metal-name">18 Karat Gold</h3>
+            <div class="rate-price-row">
+              <div class="rate-price" id="rate18k">₹5,910</div>
+              <div class="rate-unit">per gram (₹59,100 / 10g)</div>
+            </div>
+          </div>
+
+          <!-- 92.5 Sterling Silver -->
+          <div class="rate-box">
+            <span class="rate-purity">92.5% Fine</span>
+            <h3 class="rate-metal-name">Sterling Silver</h3>
+            <div class="rate-price-row">
+              <div class="rate-price" id="rateSilver">₹98</div>
+              <div class="rate-unit">per gram (₹98,000 / kg)</div>
+            </div>
+          </div>
+
+        </div>
+
+        <p class="rates-disclaimer">
+          Benchmark bullion rates sourced from Madhya Pradesh Bullion Association. Rates may vary slightly based on real-time market fluctuations. Making charges and 3% GST apply on finalized jewellery.
+        </p>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE JEWELLERY COST ESTIMATOR -->
+  <section class="calc-section" id="calculator">
+    <div class="container">
+      
+      <div style="text-align:center; max-width:640px; margin:0 auto 30px;">
+        <span class="section-eyebrow">Honest Transparency</span>
+        <h2 class="section-heading">Jewellery Cost Estimator</h2>
+        <p class="section-subtext" style="margin:8px auto 0;">
+          Calculate your estimated jewellery budget based on metal purity, net weight, standard making charges, and 3% GST.
+        </p>
+      </div>
+
+      <div class="calc-box">
+        <div class="calc-grid">
+          
+          <!-- Input Form Column -->
+          <div class="calc-form">
+            
+            <div class="form-field">
+              <label for="calcMetal">Select Metal &amp; Purity</label>
+              <select id="calcMetal" onchange="runCalculator()">
+                <option value="gold_22k" selected>22 Karat (916 Hallmark Gold)</option>
+                <option value="gold_24k">24 Karat (Pure Gold Coins / Bars)</option>
+                <option value="gold_18k">18 Karat (Diamond &amp; Lightweight Gold)</option>
+                <option value="silver_925">92.5 Fine Sterling Silver</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="calcWeight">
+                <span>Net Weight in Grams</span>
+                <span id="weightDisplay" style="color:var(--gold-deep); font-weight:700;">12.50 g</span>
+              </label>
+              <input type="number" id="calcWeight" value="12.5" min="0.5" max="500" step="0.1" oninput="runCalculator()">
+            </div>
+
+            <div class="form-field">
+              <label for="calcMaking">
+                <span>Making Charges</span>
+                <span class="slider-val-badge" id="makingBadge">12%</span>
+              </label>
+              <div class="slider-range-box">
+                <input type="range" id="calcMaking" min="8" max="18" value="12" step="1" oninput="runCalculator()">
+              </div>
+              <small style="font-size:0.75rem; color:var(--text-muted);">Standard making charges range from 8% to 16% depending on intricate handmade craftsmanship.</small>
+            </div>
+
+          </div>
+
+          <!-- Live Breakdown Receipt -->
+          <div class="calc-receipt">
+            <div class="receipt-header">
+              <h3 class="receipt-title">Estimated Cost Breakdown</h3>
+            </div>
+
+            <div class="receipt-rows">
+              <div class="receipt-row">
+                <span>Metal Value:</span>
+                <strong id="receiptMetalVal">₹90,250</strong>
+              </div>
+              <div class="receipt-row">
+                <span>Making Charges (<span id="receiptMakingPct">12%</span>):</span>
+                <strong id="receiptMakingVal">₹10,830</strong>
+              </div>
+              <div class="receipt-row">
+                <span>GST (3% Bullion):</span>
+                <strong id="receiptGstVal">₹3,032</strong>
+              </div>
+              <div class="receipt-row total-row">
+                <span>Estimated Total:</span>
+                <span class="receipt-total-val" id="receiptTotalVal">₹1,04,112</span>
+              </div>
+            </div>
+
+            <p class="receipt-note">
+              *Note: This is an indicative estimate for budgeting. Final weight is verified on certified showroom scales and exact making charge is determined by the specific handmade design selected.
+            </p>
+
+            <a href="#" id="calcWhatsAppBtn" target="_blank" rel="noopener" class="btn-send-calc-wa">
+              <span>Send This Estimate on WhatsApp</span>
+            </a>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACT & SHOWROOM VISIT -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="contact-card">
+        
+        <!-- Contact Details -->
+        <div class="contact-info-panel">
+          <span class="section-eyebrow">Visit Us in Bijuri</span>
+          <h2 class="contact-showroom-name">Shree Priya Jewellers</h2>
+          <div class="contact-tagline-sub">Trusted Since 1994 · Railway Station Road</div>
+
+          <div class="contact-detail-items">
+            
+            <div class="detail-item-box">
+              <div class="detail-icon-circle">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              </div>
+              <div>
+                <div class="detail-label">Showroom Address</div>
+                <div class="detail-text">Railway Station Road, Behind Samudayik Bhawan, Near SBI, Bijuri, Anuppur District, Madhya Pradesh - 484440</div>
+              </div>
+            </div>
+
+            <div class="detail-item-box">
+              <div class="detail-icon-circle">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <div class="detail-label">Showroom Hours</div>
+                <div class="detail-text">Monday – Sunday: Opens at 10:00 AM (Open 7 Days)</div>
+              </div>
+            </div>
+
+            <div class="detail-item-box">
+              <div class="detail-icon-circle">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </div>
+              <div>
+                <div class="detail-label">Direct WhatsApp Inquiries</div>
+                <div class="detail-text">
+                  <a href="https://wa.me/919826460145?text=Hello%20Shree%20Priya%20Jewellers,%20I%20have%20an%20inquiry%20regarding%20jewellery%20designs." target="_blank" rel="noopener" style="color:#25D366; font-weight:700;">
+                    +91 98264 60145 (Chat with Owner)
+                  </a>
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          <div class="contact-action-row">
+            <a href="https://maps.google.com/?q=Priya+Jewellers+Railway+Station+Road+Bijuri+Anuppur" target="_blank" rel="noopener" class="btn-directions">
+              <span>Open in Google Maps ↗</span>
+            </a>
+            <a href="https://www.instagram.com/shree_priya_jeweller/" target="_blank" rel="noopener" class="btn-secondary-link">
+              <span>Instagram @shree_priya_jeweller ↗</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Visual Map / Exterior Showcase -->
+        <div class="contact-visual-panel">
+          <img src="assets/images/bijuri-river-landscape.jpg" alt="Bijuri Town and Anuppur Landscape">
+          <div class="map-badge-overlay">
+            <strong>Location:</strong> Behind Samudayik Bhawan, Railway Station Road, Bijuri (MP) · GSTIN: 23AAFHB8472G1ZE
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        
+        <div class="footer-col">
+          <img src="assets/logo/logo-lockup.svg" alt="Shree Priya Jewellers" style="height:48px; width:auto; margin-bottom:12px;">
+          <p class="footer-brand-p">
+            Shree Priya Jewellers (M/s Priya Jewellers, Bijuri). Serving Bijuri, Kotma, and Anuppur district with pure 916 hallmarked gold, 92.5 sterling silver, and handmade bridal jewellery since 1994.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Showroom Collections</h4>
+          <ul class="footer-links">
+            <li><a href="#collections">916 Bridal Necklaces</a></li>
+            <li><a href="#collections">Handmade Jhumkas &amp; Earrings</a></li>
+            <li><a href="#collections">Traditional Gold Kadas</a></li>
+            <li><a href="#collections">Solitaire &amp; Wedding Rings</a></li>
+            <li><a href="#collections">92.5 Sterling Silver Payal &amp; Thali</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Customer Services</h4>
+          <ul class="footer-links">
+            <li><a href="#rates">Daily Gold Rate Benchmark</a></li>
+            <li><a href="#calculator">Price &amp; Weight Estimator</a></li>
+            <li><a href="#story">Our Bijuri Heritage</a></li>
+            <li><a href="https://www.instagram.com/shree_priya_jeweller/" target="_blank" rel="noopener">Instagram (@shree_priya_jeweller)</a></li>
+            <li><a href="https://www.facebook.com/Priyajewellers1994/" target="_blank" rel="noopener">Facebook (@Priyajewellers1994)</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 Shree Priya Jewellers. All rights reserved. GSTIN: 23AAFHB8472G1ZE</div>
+        <div>Railway Station Road, Bijuri, Anuppur District, M.P. 484440 · Crafted by LW Era</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE GLASS BOTTOM DOCK (MOBILE-FIRST) -->
+  <div class="mobile-glass-dock" role="navigation" aria-label="Mobile Bottom Navigation">
+    <a href="#home" class="dock-btn active">
+      <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+      <span>Home</span>
+    </a>
+    <a href="#rates" class="dock-btn">
+      <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+      <span>Gold Rate</span>
+    </a>
+    <a href="#calculator" class="dock-btn">
+      <svg viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01"/><path d="M12 10h.01"/><path d="M8 10h.01"/><path d="M12 14h.01"/><path d="M8 14h.01"/><path d="M12 18h.01"/><path d="M8 18h.01"/></svg>
+      <span>Estimator</span>
+    </a>
+    <a href="https://wa.me/919826460145?text=Hello%20Shree%20Priya%20Jewellers,%20I%20am%20inquiring%20about%20jewellery%20rates." target="_blank" rel="noopener" class="dock-btn dock-wa-btn">
+      <svg viewBox="0 0 24 24"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+  </div>
+
+  <!-- CATEGORY ENQUIRY MODAL (GLASS POP-UP) -->
+  <div class="modal-backdrop" id="categoryModal" onclick="handleBackdropClick(event)">
+    <div class="modal-box">
+      <div class="modal-photo-wrap">
+        <img id="modalImg" src="assets/images/cat-necklace.jpg" alt="Collection Preview">
+        <button class="modal-close-btn" onclick="closeModal()" aria-label="Close modal">✕</button>
+      </div>
+      <div class="modal-body">
+        <span class="modal-tag" id="modalTag">916 Hallmark Gold</span>
+        <h3 class="modal-title" id="modalTitle">Bridal Necklaces</h3>
+        <p class="modal-desc" id="modalDesc">Handcrafted wedding chokers and temple jewellery available in certified 22K (916) hallmarked gold.</p>
+        <a href="#" id="modalWaBtn" target="_blank" rel="noopener" class="modal-wa-btn">
+          <span>Inquire Design &amp; Weight on WhatsApp →</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Central Configuration & Interactive JavaScript -->
+  <script src="config.js"></script>
+  <script>
+    // Rates Database (Fallback + rates.json Loader)
+    let currentRates = {
+      gold_24k: 7850,
+      gold_22k: 7220,
+      gold_18k: 5910,
+      silver_925: 98
+    };
+
+    // Modal Details Dataset
+    const collectionData = {
+      necklaces: {
+        tag: "22K 916 Hallmark",
+        title: "Bridal Necklaces & Chokers",
+        desc: "Each necklace is meticulously handcrafted by experienced karigars with certified 916 hallmarked purity. Custom bridal sets, antique polki chokers, and temple work tailored for your wedding trousseau.",
+        img: "assets/images/cat-necklace.jpg"
+      },
+      earrings: {
+        tag: "Handmade Hallmark Gold",
+        title: "Handmade Jhumkas & Drops",
+        desc: "Signature handmade gold earrings from Bijuri. Lightweight daily wear studs, classic chandbalis, and heavy royal jhumkas with delicate seed pearls and filigree drops.",
+        img: "assets/images/cat-earrings.jpg"
+      },
+      bangles: {
+        tag: "Solid 916 Hallmark",
+        title: "Traditional Kadas & Bangles",
+        desc: "Heirloom gold bangles and antique Rajasthani/MP kadas. Available in standard 2.4, 2.6 and 2.8 sizes, finished with comfortable screw fittings or solid slip-on designs.",
+        img: "assets/images/cat-bangles.jpg"
+      },
+      rings: {
+        tag: "22K & 18K Hallmarked",
+        title: "Rings & Solitaires",
+        desc: "Engagement solitaires, spiritual Om/Swastik rings, and traditional floral bands. Certified hallmark stamp inside every band for lifelong peace of mind.",
+        img: "assets/images/cat-rings.jpg"
+      },
+      pendants: {
+        tag: "Sacred & Daily Wear",
+        title: "Sacred Pendants & Mangalsutras",
+        desc: "Devotional Bal Gopal and Ganesha pendants, delicate gold chains, and certified 916 black-bead mangalsutras designed for daily elegance.",
+        img: "assets/images/cat-pendants.jpg"
+      },
+      silver: {
+        tag: "92.5 Fine Sterling Silver",
+        title: "92.5 Sterling Silver Collection",
+        desc: "Handmade silver anklets (payal), silver coins, pooja thalis, god idols, and modern 92.5 sterling silver bracelets verified with BIS silver hallmark.",
+        img: "assets/images/cat-silver.jpg"
+      }
+    };
+
+    // Load rates.json dynamically
+    async function loadLiveRates() {
+      try {
+        const res = await fetch('rates.json');
+        if (res.ok) {
+          const data = await res.json();
+          if (data && data.rates) {
+            currentRates.gold_24k = data.rates.gold_24k.per_gram;
+            currentRates.gold_22k = data.rates.gold_22k.per_gram;
+            currentRates.gold_18k = data.rates.gold_18k.per_gram;
+            currentRates.silver_925 = data.rates.silver_925.per_gram;
+
+            // Update DOM with smooth count-up
+            animateValue('rate24k', currentRates.gold_24k, '₹');
+            animateValue('rate22k', currentRates.gold_22k, '₹');
+            animateValue('rate18k', currentRates.gold_18k, '₹');
+            animateValue('rateSilver', currentRates.silver_925, '₹');
+
+            if (data.last_updated && document.getElementById('ratesLastUpdated')) {
+              document.getElementById('ratesLastUpdated').textContent = `${data.last_updated} · ${data.time || '10:00 AM'}`;
+            }
+          }
+        }
+      } catch (e) {
+        console.log("Using cached bullion benchmarks");
+      }
+      runCalculator();
+    }
+
+    // Smooth Count-Up Animation
+    function animateValue(id, target, prefix = '') {
+      const el = document.getElementById(id);
+      if (!el) return;
+      const start = Math.floor(target * 0.94);
+      const duration = 1200;
+      const startTime = performance.now();
+
+      function update(currentTime) {
+        const elapsed = currentTime - startTime;
+        const progress = Math.min(elapsed / duration, 1);
+        const easeOut = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(start + (target - start) * easeOut);
+        el.textContent = `${prefix}${current.toLocaleString('en-IN')}`;
+        if (progress < 1) {
+          requestAnimationFrame(update);
+        } else {
+          el.textContent = `${prefix}${target.toLocaleString('en-IN')}`;
+        }
+      }
+      requestAnimationFrame(update);
+    }
+
+    // Interactive Cost Estimator
+    function runCalculator() {
+      const metal = document.getElementById('calcMetal').value;
+      const weightInput = document.getElementById('calcWeight');
+      const makingInput = document.getElementById('calcMaking');
+
+      let weight = parseFloat(weightInput.value) || 0;
+      if (weight <= 0) weight = 0.5;
+
+      const makingPct = parseInt(makingInput.value) || 12;
+      document.getElementById('makingBadge').textContent = `${makingPct}%`;
+      document.getElementById('weightDisplay').textContent = `${weight.toFixed(2)} g`;
+      document.getElementById('receiptMakingPct').textContent = `${makingPct}%`;
+
+      const ratePerGram = currentRates[metal] || currentRates.gold_22k;
+      const metalVal = Math.round(weight * ratePerGram);
+      const makingVal = Math.round(metalVal * (makingPct / 100));
+      const subtotal = metalVal + makingVal;
+      const gstVal = Math.round(subtotal * 0.03);
+      const totalVal = subtotal + gstVal;
+
+      document.getElementById('receiptMetalVal').textContent = `₹${metalVal.toLocaleString('en-IN')}`;
+      document.getElementById('receiptMakingVal').textContent = `₹${makingVal.toLocaleString('en-IN')}`;
+      document.getElementById('receiptGstVal').textContent = `₹${gstVal.toLocaleString('en-IN')}`;
+      document.getElementById('receiptTotalVal').textContent = `₹${totalVal.toLocaleString('en-IN')}`;
+
+      // WhatsApp Button with pre-filled message
+      const metalName = document.getElementById('calcMetal').selectedOptions[0].text;
+      const waMsg = `Hello Shree Priya Jewellers, I calculated an estimate on your website:%0A- Metal: ${encodeURIComponent(metalName)}%0A- Weight: ${weight.toFixed(2)} grams%0A- Estimated Total: ₹${totalVal.toLocaleString('en-IN')}%0AI would like to inquire about showroom designs and making charges.`;
+      
+      const phone = (typeof SHOP_CONFIG !== 'undefined' && SHOP_CONFIG.whatsappNumber) ? SHOP_CONFIG.whatsappNumber : '919826460145';
+      document.getElementById('calcWhatsAppBtn').href = `https://wa.me/${phone}?text=${waMsg}`;
+    }
+
+    // Category Glass Pop-Up Modal
+    function openModal(key) {
+      const data = collectionData[key];
+      if (!data) return;
+
+      document.getElementById('modalImg').src = data.img;
+      document.getElementById('modalTag').textContent = data.tag;
+      document.getElementById('modalTitle').textContent = data.title;
+      document.getElementById('modalDesc').textContent = data.desc;
+
+      const phone = (typeof SHOP_CONFIG !== 'undefined' && SHOP_CONFIG.whatsappNumber) ? SHOP_CONFIG.whatsappNumber : '919826460145';
+      const msg = `Hello Shree Priya Jewellers, I saw the ${encodeURIComponent(data.title)} on your website and would like to see available designs and rates.`;
+      document.getElementById('modalWaBtn').href = `https://wa.me/${phone}?text=${msg}`;
+
+      const modal = document.getElementById('categoryModal');
+      modal.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('categoryModal');
+      modal.classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function handleBackdropClick(e) {
+      if (e.target.id === 'categoryModal') {
+        closeModal();
+      }
+    }
+
+    // Scroll Progress Line
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      const bar = document.getElementById('scrollProgress');
+      if (bar) bar.style.width = scrolled + '%';
+    });
+
+    // Close modal on Escape
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeModal();
+    });
+
+    // Run on Page Load
+    document.addEventListener('DOMContentLoaded', () => {
+      loadLiveRates();
+    });
+  </script>
+
+</body>
+</html>
