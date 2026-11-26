@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LW Era · Client Showcase &amp; Live Demos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #030712;
+      --card-bg: #0b1329;
+      --card-border: rgba(56, 189, 248, 0.2);
+      --accent-cyan: #38bdf8;
+      --accent-gold: #fbbf24;
+      --text-white: #f8fafc;
+      --text-muted: #94a3b8;
+    }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    body {
+      background-color: var(--bg);
+      background-image: 
+        radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.12) 0px, transparent 50%),
+        radial-gradient(at 100% 100%, rgba(251, 191, 36, 0.08) 0px, transparent 50%);
+      color: var(--text-white);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      min-height: 100vh;
+      padding: 40px 20px 80px;
+    }
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid var(--accent-cyan);
+      color: var(--accent-cyan);
+      font-size: 0.8rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-family: 'Outfit', sans-serif;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+    }
+    h1 span {
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    p.subtitle {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      max-width: 650px;
+      margin: 0 auto;
+      line-height: 1.6;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+      gap: 30px;
+    }
+    .project-card {
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      position: relative;
+    }
+    .project-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(56, 189, 248, 0.5);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+    .preview-box {
+      height: 220px;
+      width: 100%;
+      background: #020617;
+      position: relative;
+      overflow: hidden;
+    }
+    .preview-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transition: transform 0.5s ease;
+    }
+    .project-card:hover .preview-box img {
+      transform: scale(1.05);
+    }
+    .tag-category {
+      position: absolute;
+      top: 14px;
+      left: 14px;
+      background: rgba(3, 7, 18, 0.85);
+      backdrop-filter: blur(8px);
+      padding: 4px 12px;
+      border-radius: 8px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #38bdf8;
+      border: 1px solid rgba(56, 189, 248, 0.3);
+    }
+    .card-body {
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+    .project-title {
+      font-family: 'Outfit', sans-serif;
+      font-size: 1.45rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: #ffffff;
+    }
+    .project-desc {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+      line-height: 1.55;
+      margin-bottom: 20px;
+    }
+    .meta-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .meta-tag {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 0.78rem;
+      color: #cbd5e1;
+    }
+    .btn-launch {
+      margin-top: auto;
+      background: linear-gradient(135deg, #0284c7, #2563eb);
+      color: #ffffff;
+      padding: 13px 20px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.95rem;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 4px 14px rgba(2, 132, 199, 0.3);
+    }
+    .btn-launch:hover {
+      background: linear-gradient(135deg, #0369a1, #1d4ed8);
+      transform: translateY(-2px);
+    }
+    footer {
+      text-align: center;
+      margin-top: 70px;
+      font-size: 0.88rem;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="badge">LW Era Agency Portfolio</div>
+      <h1>High-Converting <span>Client Showcases</span></h1>
+      <p class="subtitle">Curated live showroom prototypes and digital conversion landing pages engineered for premier regional businesses.</p>
+    </header>
+
+    <div class="grid">
+      
+      <!-- Baba Wholesale -->
+      <div class="project-card">
+        <div class="preview-box">
+          <img src="baba-wholesale/assets/baba-hero-composite.jpg" alt="Baba Wholesale Showcase">
+          <span class="tag-category">GARMENTS &amp; BRIDAL</span>
+        </div>
+        <div class="card-body">
+          <h2 class="project-title">Baba Wholesale</h2>
+          <p class="project-desc">Burhar's landmark 2-story family clothing &amp; bridal saree wholesale showroom. Includes interactive margin calculator, video reel popups, and instant WhatsApp quoting.</p>
+          <div class="meta-tags">
+            <span class="meta-tag">⚡ 75+ Yrs Legacy</span>
+            <span class="meta-tag">🎥 Instagram Reels Modal</span>
+            <span class="meta-tag">🧮 Savings Calculator</span>
+          </div>
+          <a href="baba-wholesale/" class="btn-launch">
+            Launch Live Demo <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sheetal Handloom -->
+      <div class="project-card">
+        <div class="preview-box">
+          <img src="sheetal-handloom/assets/sheetal-hero-composite.jpg" alt="Sheetal Handloom Showcase">
+          <span class="tag-category">HANDLOOM &amp; HOME DECOR</span>
+        </div>
+        <div class="card-body">
+          <h2 class="project-title">Sheetal Handloom</h2>
+          <p class="project-desc">District's pioneer home decor &amp; textile showroom for cotton bedsheets, blackout velvet drapes, and 2-ply Korean mink blankets at direct loom market rates.</p>
+          <div class="meta-tags">
+            <span class="meta-tag">⚡ 23+ Yrs Trust</span>
+            <span class="meta-tag">🛏️ 10,000+ Running Fabrics</span>
+            <span class="meta-tag">💬 1-Tap WhatsApp Quotation</span>
+          </div>
+          <a href="sheetal-handloom/" class="btn-launch">
+            Launch Live Demo <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Shriji Gypsum -->
+      <div class="project-card">
+        <div class="preview-box">
+          <img src="shriji-gypsum/assets/shop-front-real.jpg" alt="Shriji Gypsum Showcase">
+          <span class="tag-category">INTERIOR &amp; PVC HUB</span>
+        </div>
+        <div class="card-body">
+          <h2 class="project-title">Shriji Gypsum &amp; PVC Hub</h2>
+          <p class="project-desc">Premier false ceiling studio, waterproof PVC wall panels, fluted louvers, and stepped cove lighting showcase with real site video reels.</p>
+          <div class="meta-tags">
+            <span class="meta-tag">⚡ 50+ Real Site Handover Reels</span>
+            <span class="meta-tag">📐 Live Video Walkthrough</span>
+            <span class="meta-tag">🏛️ Burhar JP Complex</span>
+          </div>
+          <a href="shriji-gypsum/" class="btn-launch">
+            Launch Live Demo <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <footer>
+      © 2026 LW Era. All showcased prototypes are property of Lovekush Manjhi (Lovekush-manjhi05).
+    </footer>
+  </div>
+</body>
+</html>
